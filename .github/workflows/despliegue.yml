@@ -27,3 +27,6 @@ jobs:
       - name: Desplegar
         id: deployment
         uses: actions/deploy-pages@v4
+        
+      - name: Probando mis secretos
+        run: echo "La contraseña secreta es ${{ secrets.SUPER_SECRET_PASSWORD }}"
